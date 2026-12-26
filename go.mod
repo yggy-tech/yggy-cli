@@ -1,6 +1,6 @@
 module github.com/yggy-tech/yggy-cli
 
-go 1.25.1
+go 1.26.12
 
 require golang.org/x/term v0.32.0
 
